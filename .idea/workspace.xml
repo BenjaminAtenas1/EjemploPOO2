@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="231e07f3-1fc2-4421-931f-63814a1e48d0" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.531245609980466E-18" />
+      <entry key="MS500" value="2.735325229966249E-4" />
+      <entry key="S2" value="0.12860333848669694" />
+      <entry key="S5" value="0.44025155351134077" />
+      <entry key="S10" value="0.6635160870190503" />
+      <entry key="S30" value="0.9013170136290855" />
+      <entry key="S60" value="1.287729180064677" />
+      <entry key="M2" value="2.4631757708664446" />
+      <entry key="M5" value="8.533786539769803" />
+      <entry key="M10" value="26.946765576616475" />
+      <entry key="M15" value="47.08612772784795" />
+      <entry key="M30" value="91.33932845790561" />
+      <entry key="H1" value="132.41162849661214" />
+      <entry key="H2" value="160.99681720946782" />
+      <entry key="H4" value="177.95152189177335" />
+      <entry key="D1" value="193.6683621210792" />
+      <entry key="W1" value="196.52004966797742" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000002" />
+      <entry key="S10" value="1.0000000138158542" />
+      <entry key="S30" value="1.002402809764412" />
+      <entry key="S60" value="1.0508244850877566" />
+      <entry key="M2" value="1.2803540050592088" />
+      <entry key="M5" value="3.019111761767076" />
+      <entry key="M10" value="8.246811093784448" />
+      <entry key="M15" value="13.081899373318805" />
+      <entry key="M30" value="21.988732322321432" />
+      <entry key="H1" value="29.09412214381098" />
+      <entry key="H2" value="33.63074705818371" />
+      <entry key="H4" value="36.20152039124963" />
+      <entry key="D1" value="38.51686273089317" />
+      <entry key="W1" value="38.93055834764265" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.801538229259107E-7" />
+      <entry key="MS500" value="0.05454303438012667" />
+      <entry key="S2" value="0.5704582442476085" />
+      <entry key="S5" value="1.1246232657262818" />
+      <entry key="S10" value="1.4786793239298384" />
+      <entry key="S30" value="1.8339849167695303" />
+      <entry key="S60" value="2.3010938743378153" />
+      <entry key="M2" value="3.7194370560947054" />
+      <entry key="M5" value="11.521689537570317" />
+      <entry key="M10" value="35.142976204540645" />
+      <entry key="M15" value="60.11065296968417" />
+      <entry key="M30" value="113.27536684335948" />
+      <entry key="H1" value="161.46894367713395" />
+      <entry key="H2" value="194.60564250670453" />
+      <entry key="H4" value="214.14105603256772" />
+      <entry key="D1" value="232.183070429675" />
+      <entry key="W1" value="235.4502962020222" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EKPVnLX5ELD5eO3pwRyAdjrtV2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Dell/IdeaProjects/PracticaPooPersonajes/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="App.Main" />
+      <module name="PracticaPooPersonajes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="App.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="231e07f3-1fc2-4421-931f-63814a1e48d0" name="Changes" comment="" />
+      <created>1779924317117</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779924317117</updated>
+      <workItem from="1779924318235" duration="3511000" />
+      <workItem from="1780017795380" duration="1338000" />
+      <workItem from="1780087301924" duration="2901000" />
+      <workItem from="1780708642154" duration="606000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
